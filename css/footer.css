@@ -1,0 +1,188 @@
+        .footer-container {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 50px 5% 20px;
+            border-top: 3px solid  #007bff;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .logo-section h1{
+            color:  #007bff;
+            font-weight: 900;
+            font-size: 70px;
+        }
+        /* Section 1: Logo */
+        .logo-section img {
+            height: 60px;
+            margin-bottom: 20px;
+            filter: brightness(0) invert(1);
+        }
+
+        .logo-section p {
+            color: #cccccc;
+            font-size: 14px;
+            line-height: 1.6;
+            max-width: 250px;
+        }
+
+        /* Section 2: Navigation */
+        .nav-section h3 {
+            color: #007bff;
+            font-size: 18px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .vertical-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .vertical-nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 5px 0;
+            transition: all 0.3s ease;
+            border-left: 2px solid transparent;
+            padding-left: 10px;
+        }
+
+        .vertical-nav a:hover {
+            color: #007bff;
+            border-left: 2px solid #007bff;
+            padding-left: 15px;
+        }
+
+        /* Section 3: Contact & Social */
+        .contact-section h3 {
+            color: #007bff;
+            font-size: 18px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #cccccc;
+            font-size: 14px;
+        }
+
+        .contact-item i {
+            color: #007bff;
+            width: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #333333;
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background-color: #007bff;
+            transform: translateY(-3px);
+        }
+
+        /* Section 4: Search */
+        .search-section h3 {
+            color: #007bff;
+            font-size: 18px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .search-section p {
+            color: #cccccc;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .search-box {
+            display: flex;
+            margin-top: 15px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            background-color: #222222;
+            color: white;
+            font-size: 14px;
+            border-radius: 4px 0 0 4px;
+        }
+
+        .search-box button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 0 20px;
+            cursor: pointer;
+            border-radius: 0 4px 4px 0;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .search-box button:hover {
+            background-color: #e00870;
+        }
+
+        /* Copyright Section */
+        .copyright {
+            text-align: center;
+            padding-top: 25px;
+            border-top: 1px solid #333333;
+            color: #999999;
+            font-size: 14px;
+        }
+
+        .copyright a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
